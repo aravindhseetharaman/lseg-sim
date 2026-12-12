@@ -1,5 +1,5 @@
 line1
 line2 -mychange
-line2
-line2 - team mate
-line3
+line3 - team mate
+line4
+line5
