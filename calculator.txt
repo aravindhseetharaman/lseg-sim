@@ -1,2 +1,4 @@
 Addition
 subtraction
+multiplicatio
+division
